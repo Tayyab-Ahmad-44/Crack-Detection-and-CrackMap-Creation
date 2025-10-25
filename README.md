@@ -227,18 +227,7 @@ The application uses a centralized configuration system in `config.py`. Key sett
 - **Type Classification**: Images are categorized by type (overlay, crack_map, etc.)
 - **Access Control**: Images can be retrieved, listed, and deleted via API endpoints
 
-## API Documentation
 
-Once the server is running, visit `http://localhost:8000/docs` for interactive API documentation.
-
-## Modular Architecture Benefits
-
-- **Separation of Concerns**: Each module has a single responsibility
-- **Easy Testing**: Individual components can be tested independently
-- **Maintainability**: Changes to one module don't affect others
-- **Scalability**: Easy to add new features or modify existing ones
-- **Configuration Management**: Centralized settings that are easy to modify
-- **Error Handling**: Proper exception handling throughout the application
 
 ## Notes
 
